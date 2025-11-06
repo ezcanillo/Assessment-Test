@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AssessmentTest</string>
+
+    <!-- Header & Instruction Text -->
+    <string name="instruction_text">Accomplish assessment first before proceeding to appointment.</string>
+    <string name="heading_text">HELP US GET TO KNOW YOU MORE.</string>
+    <string name="button_back">BACK</string>
+    <string name="button_next">NEXT</string>
+    <string name="button_finish">FINISH</string>
+
+    <!-- Format Strings for Java -->
+    <string name="progress_format">%1$d of %2$d</string>
+    <string name="results_message">Assessment complete! Your total score is: %1$d</string>
+
+    <!-- Answer Choices (Score 0, 1, 2, 3) -->
+    <string name="answer_not_at_all">Not at all</string>        <!-- Score 0 -->
+    <string name="answer_several_days">Several days</string>    <!-- Score 1 -->
+    <string name="answer_more_than_half_the_days">More than half the days</string> <!-- Score 2 -->
+    <string name="answer_nearly_every_day">Nearly every day</string> <!-- Score 3 -->
+
+    <!-- Question Content (9 Questions) -->
+    <string name="question_1">Little interest or pleasure in doing things</string>
+    <string name="question_2">Feeling down, depressed, or hopeless</string>
+    <string name="question_3">Trouble falling or staying asleep, or sleeping too much</string>
+    <string name="question_4">Feeling tired or having little energy</string>
+    <string name="question_5">Poor appetite or overeating</string>
+    <string name="question_6">Feeling bad about yourself, or that you are a failure</string>
+    <string name="question_7">Trouble concentrating on things, such as reading or watching TV</string>
+    <string name="question_8">Moving or speaking so slowly that other people could have noticed? Or the opposite—being so fidgety or restless that you have been moving around a lot more than usual</string>
+    <string name="question_9">Thoughts that you would be better off dead or of hurting yourself in some way</string>
+
+</resources>

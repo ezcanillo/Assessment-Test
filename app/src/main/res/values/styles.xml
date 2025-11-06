@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Defines the custom text style used throughout the assessment.
+         NOTE: The custom font reference has been permanently removed
+         to eliminate the "Cannot resolve symbol '@font/poppins'" error
+         since the Poppins font file is missing. -->
+    <style name="PoppinsTextAppearance">
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>
