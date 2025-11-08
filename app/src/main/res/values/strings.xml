@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Assessment Result</string>
+    <string name="home_only">Home</string>
+    <string name="heading_assessment_result">ASSESSMENT RESULT</string>
+    <string name="info_paragraph">
+        It’s important for patients to be open and honest during the assessment process and to ask
+        questions or seek clarification about any concerns they may. This assessment aims to
+        provide a comprehensive understanding of the patient’s mental health status and to
+        guide appropriate treatment and support strategies.
+    </string>
+    <string name="subheading_phq9">According to PHQ-9 (PATIENT HEALTH QUESTIONNAIRE)</string>
+    <string name="table_header_col1">Table 1</string>
+    <string name="table_header_col2">Potential Diagnosis</string>
+    <string name="table_data_score">1–9</string>
+    <string name="table_data_diagnosis">Minimal Symptoms</string>
+    <string name="subheading_cta">LET US LEND YOU A HAND</string>
+    <string name="button_book_appointment">Book Appointment</string>
+</resources>
